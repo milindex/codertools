@@ -57,7 +57,8 @@ export const Footer = () => (
       <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-5 text-xs text-fg-muted">
         <p>
           © {new Date().getFullYear()} {AppConfig.siteName}. Built for
-          developers.
+          developers.{' '}
+          <span className="text-fg-subtle">v{AppConfig.version}</span>
         </p>
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
           <Link

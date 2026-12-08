@@ -1,4 +1,7 @@
+import pkg from '../../package.json';
+
 export const AppConfig = {
+  version: pkg.version,
   siteName: 'CoderTools',
   title: 'CoderTools — Developer tools that run in your browser',
   description:
