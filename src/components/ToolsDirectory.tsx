@@ -82,8 +82,8 @@ export const ToolsDirectory = ({
   };
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[220px_1fr]">
-      <aside className="lg:sticky lg:top-20 lg:self-start">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[220px_1fr]">
+      <aside className="min-w-0 lg:sticky lg:top-20 lg:self-start">
         <div className="mb-2 flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-fg-muted">
           <SlidersHorizontal aria-hidden className="h-3.5 w-3.5" />
           Categories
