@@ -108,7 +108,7 @@ export default function HomePage() {
             </p>
 
             <form
-              action="/tools"
+              action="/tools/"
               className="mx-auto mt-8 flex max-w-xl items-center gap-2"
               method="get"
             >

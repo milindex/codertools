@@ -10,7 +10,13 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/analytics/', '/offline/'],
+        disallow: [
+          '/api/',
+          '/analytics/',
+          '/offline/',
+          // Search/filter variants (e.g. /tools/?q=uuid) are duplicates of /tools/.
+          '/*?*',
+        ],
       },
     ],
     sitemap: `${AppConfig.url}/sitemap.xml`,

@@ -1,0 +1,16 @@
+# Static build assets and metadata files should never appear in search results.
+# Google discovers these by crawling <link> tags and the manifest, so mark them
+# noindex at the HTTP layer (robots.txt cannot target query-free asset files
+# without also blocking crawlers from fetching them to see this directive).
+
+/_next/static/media/*
+  X-Robots-Tag: noindex
+
+/favicon.ico
+  X-Robots-Tag: noindex
+
+/manifest.webmanifest
+  X-Robots-Tag: noindex
+
+/sw.js
+  X-Robots-Tag: noindex

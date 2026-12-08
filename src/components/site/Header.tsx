@@ -25,7 +25,7 @@ const SearchForm = ({
   className?: string;
   id?: string;
 }) => (
-  <form action="/tools" className={className} method="get">
+  <form action="/tools/" className={className} method="get">
     <label className="sr-only" htmlFor={id}>
       Search tools
     </label>

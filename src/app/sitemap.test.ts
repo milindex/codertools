@@ -24,4 +24,14 @@ describe('sitemap', () => {
     expect(urls).not.toContain(`${AppConfig.url}/analytics/`);
     expect(urls).not.toContain(`${AppConfig.url}/offline/`);
   });
+
+  it('only lists canonical HTML pages', () => {
+    for (const url of sitemap().map((entry) => entry.url)) {
+      expect(url.startsWith(AppConfig.url)).toBe(true);
+      expect(url.endsWith('/')).toBe(true);
+      expect(url).not.toContain('?');
+      expect(url).not.toContain('/_next/');
+      expect(url).not.toMatch(/\.(?:css|js|json|ico|png|svg|webmanifest|woff2?)$/);
+    }
+  });
 });
